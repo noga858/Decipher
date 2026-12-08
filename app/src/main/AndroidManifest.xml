@@ -13,15 +13,19 @@
         android:theme="@style/Theme.Decipher">
         <activity
             android:name=".Screen4"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".Screen3"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".Screen2"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".Screen1"
+            android:screenOrientation="portrait"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

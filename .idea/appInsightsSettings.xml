@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="noga.example.decipher" />
+                  <option name="mobileSdkAppId" value="1:51915393484:android:93f38150e04bc7911a7569" />
+                  <option name="projectId" value="decipher-10558" />
+                  <option name="projectNumber" value="51915393484" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

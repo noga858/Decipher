@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51915393484",
+    "project_id": "decipher-10558",
+    "storage_bucket": "decipher-10558.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51915393484:android:93f38150e04bc7911a7569",
+        "android_client_info": {
+          "package_name": "noga.example.decipher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwz1aEPAW-r062q1lAXx6ahCHPx52lrJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

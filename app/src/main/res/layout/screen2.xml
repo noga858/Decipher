@@ -5,12 +5,57 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/s2_background"
     android:orientation="vertical"
     tools:context=".Screen2">
 
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="match_parent"
+
+    <ImageButton
+        android:id="@+id/imageButton"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="TextView" />
+        android:layout_gravity="right"
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/menu_pic_smaller" />
+
+    <LinearLayout
+        android:layout_width="290dp"
+        android:layout_height="412dp"
+        android:background="@drawable/s2_rules_background"
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:paddingRight="40dp"
+        android:paddingLeft="50dp"
+        android:paddingTop="70dp"
+        android:paddingBottom="60dp"
+        android:orientation="vertical">>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/comic_neue"
+                android:text="@string/rules_text"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/imageButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="15sp"
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/back_btn_green" />
+
+
 </LinearLayout>

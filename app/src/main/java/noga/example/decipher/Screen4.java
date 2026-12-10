@@ -20,5 +20,13 @@ public class Screen4 extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        // ===== החדש: מציגים את ה-Login בפתיחת המסך =====
+        if (savedInstanceState == null) {
+            getSupportFragmentManager()
+                    .beginTransaction()
+                    .replace(R.id.fragmentContainer, new Fragment_login())
+                    .commit();
+        }
     }
 }

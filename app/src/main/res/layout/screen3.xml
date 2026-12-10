@@ -6,6 +6,46 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:background="@drawable/s3_background"
     tools:context=".Screen3">
+
+    <ImageButton
+        android:id="@+id/imageButton3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/menu_pic_smaller" />
+
+    <LinearLayout
+        android:layout_width="320dp"
+        android:layout_height="273dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="190dp"
+        android:background="@drawable/s3_about_background"
+        android:paddingLeft="80dp"
+        android:paddingRight="60dp"
+        android:paddingTop="65dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/comic_neue"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            android:text="@string/creator_info" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/imageButton4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/back_btn_turquoise" />
+
 
 </LinearLayout>

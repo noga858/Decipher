@@ -5,14 +5,16 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@drawable/s4_fragment_signup_background"
-    android:paddingTop="220dp"
-    android:paddingBottom="15dp"
     tools:context=".Fragment_signup">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="650" />
 
     <FrameLayout
         android:layout_width="280dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="40dp"
         android:layout_marginLeft="40dp"
         android:layout_marginBottom="14dp">
 
@@ -25,6 +27,7 @@
         <ImageView
             android:id="@+id/letterConfirmPassword"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_c" />
     </FrameLayout>
 
@@ -44,6 +47,7 @@
         <ImageView
             android:id="@+id/letterUsername"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_e" />
     </FrameLayout>
 
@@ -63,8 +67,8 @@
         <ImageView
             android:id="@+id/s4_login_imgv_e"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_e" />
-
     </FrameLayout>
 
     <FrameLayout
@@ -83,6 +87,7 @@
         <ImageView
             android:id="@+id/letterLoginPassword"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_e" />
     </FrameLayout>
 
@@ -92,6 +97,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_marginTop="10dp"
+        android:scaleType="fitCenter"
         android:background="@android:color/transparent"
         android:src="@drawable/s4_fragment_signup_save" />
 
@@ -101,9 +107,13 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_marginTop="30dp"
+        android:scaleType="fitCenter"
         android:background="@android:color/transparent"
         android:src="@drawable/back_btn_turquoise" />
 
-
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="105" />
 
 </LinearLayout>

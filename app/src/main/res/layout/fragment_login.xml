@@ -5,15 +5,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/s4_fragment_login_background"
-    android:paddingTop="220dp"
-    android:paddingBottom="100dp"
     android:orientation="vertical"
     tools:context=".Fragment_login">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="625" />
 
     <FrameLayout
         android:layout_width="280dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
         android:layout_marginLeft="40dp"
         android:layout_marginBottom="22dp">
 
@@ -26,8 +28,8 @@
         <ImageView
             android:id="@+id/s4_login_imgv_e"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_e" />
-
     </FrameLayout>
 
     <FrameLayout
@@ -46,6 +48,7 @@
         <ImageView
             android:id="@+id/letterLoginPassword"
             style="@style/s4_comic_letter"
+            android:scaleType="fitCenter"
             android:src="@drawable/s4_e" />
     </FrameLayout>
 
@@ -56,6 +59,7 @@
         android:layout_gravity="center"
         android:layout_marginTop="30dp"
         android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
         android:src="@drawable/s4_fragment_login_save" />
 
     <ImageButton
@@ -65,6 +69,12 @@
         android:layout_gravity="center"
         android:layout_marginTop="40dp"
         android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
         android:src="@drawable/back_btn_green" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="415" />
 
 </LinearLayout>

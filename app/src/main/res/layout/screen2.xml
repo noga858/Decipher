@@ -9,26 +9,30 @@
     android:orientation="vertical"
     tools:context=".Screen2">
 
-
     <ImageButton
         android:id="@+id/imageButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="right"
+        android:scaleType="fitCenter"
         android:background="@android:color/transparent"
         app:srcCompat="@drawable/menu_pic_smaller" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="290" />
 
     <LinearLayout
         android:layout_width="290dp"
         android:layout_height="412dp"
-        android:background="@drawable/s2_rules_background"
         android:layout_gravity="center"
-        android:layout_marginTop="100dp"
-        android:paddingRight="40dp"
+        android:background="@drawable/s2_rules_background"
         android:paddingLeft="50dp"
+        android:paddingRight="40dp"
         android:paddingTop="70dp"
         android:paddingBottom="60dp"
-        android:orientation="vertical">>
+        android:orientation="vertical">
 
         <ScrollView
             android:layout_width="match_parent"
@@ -43,9 +47,7 @@
                 android:textColor="#000000"
                 android:textSize="16sp"
                 android:textStyle="bold" />
-
         </ScrollView>
-
     </LinearLayout>
 
     <ImageButton
@@ -53,9 +55,14 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:layout_marginTop="15sp"
+        android:layout_marginTop="15dp"
+        android:scaleType="fitCenter"
         android:background="@android:color/transparent"
         app:srcCompat="@drawable/back_btn_green" />
 
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="125" />
 
 </LinearLayout>

@@ -15,17 +15,12 @@ public class Screen4 extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.screen4);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
 
-        // ===== החדש: מציגים את ה-Login בפתיחת המסך =====
+        // ===== מציגים את ה-Sign up בפתיחת המסך =====
         if (savedInstanceState == null) {
             getSupportFragmentManager()
                     .beginTransaction()
-                    .replace(R.id.fragmentContainer, new Fragment_login())
+                    .replace(R.id.fragmentContainer, new Fragment_signup())
                     .commit();
         }
     }

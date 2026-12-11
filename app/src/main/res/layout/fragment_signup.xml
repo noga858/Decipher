@@ -1,13 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
     android:background="@drawable/s4_fragment_signup_background"
-    android:paddingTop="290dp"
-    android:paddingBottom="130dp"
-    tools:context=".Fragment_signin">
+    android:paddingTop="220dp"
+    android:paddingBottom="15dp"
+    tools:context=".Fragment_signup">
+
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="14dp">
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            style="@style/s4_field"
+            android:hint="ONFIRM PASSWORD..."
+            android:inputType="textPassword" />
+
+        <ImageView
+            android:id="@+id/letterConfirmPassword"
+            style="@style/s4_comic_letter"
+            android:src="@drawable/s4_c" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="20dp">
+
+        <EditText
+            android:id="@+id/etUsername"
+            style="@style/s4_field"
+            android:hint="NTER USERNAME..."
+            android:inputType="text" />
+
+        <ImageView
+            android:id="@+id/letterUsername"
+            style="@style/s4_comic_letter"
+            android:src="@drawable/s4_e" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="22dp">
+
+        <EditText
+            android:id="@+id/s4_signin_et_mail"
+            style="@style/s4_field"
+            android:hint="NTER MAIL..."
+            android:inputType="textEmailAddress" />
+
+        <ImageView
+            android:id="@+id/s4_login_imgv_e"
+            style="@style/s4_comic_letter"
+            android:src="@drawable/s4_e" />
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="22dp">
+
+        <EditText
+            android:id="@+id/etLoginPassword"
+            style="@style/s4_field"
+            android:hint="NTER PASSWORD..."
+            android:inputType="textPassword" />
+
+        <ImageView
+            android:id="@+id/letterLoginPassword"
+            style="@style/s4_comic_letter"
+            android:src="@drawable/s4_e" />
+    </FrameLayout>
+
+    <ImageButton
+        android:id="@+id/btnLoginSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/s4_fragment_signup_save" />
+
+    <ImageButton
+        android:id="@+id/badbs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/back_btn_turquoise" />
 
 
 
-</FrameLayout>
+</LinearLayout>

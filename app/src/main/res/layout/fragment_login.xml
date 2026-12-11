@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/s4_fragment_login_background"
     android:paddingTop="220dp"
-    android:paddingBottom="130dp"
+    android:paddingBottom="100dp"
+    android:orientation="vertical"
     tools:context=".Fragment_login">
 
     <FrameLayout
-        android:layout_width="300dp"
+        android:layout_width="280dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
         android:layout_marginLeft="40dp"
         android:layout_marginBottom="22dp">
 
@@ -28,4 +30,41 @@
 
     </FrameLayout>
 
-</FrameLayout>
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginBottom="22dp">
+
+        <EditText
+            android:id="@+id/etLoginPassword"
+            style="@style/s4_field"
+            android:hint="NTER PASSWORD..."
+            android:inputType="textPassword" />
+
+        <ImageView
+            android:id="@+id/letterLoginPassword"
+            style="@style/s4_comic_letter"
+            android:src="@drawable/s4_e" />
+    </FrameLayout>
+
+    <ImageButton
+        android:id="@+id/btnLoginSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/s4_fragment_login_save" />
+
+    <ImageButton
+        android:id="@+id/badbs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/back_btn_green" />
+
+</LinearLayout>

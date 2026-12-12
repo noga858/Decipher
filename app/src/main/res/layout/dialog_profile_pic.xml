@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="320dp"
+    android:layout_height="420dp"
+    android:background="@drawable/dialog_profilepic_background"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <!-- 3 תמונות בכל שורה -->
+    <GridLayout
+        android:id="@+id/dlg_grid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="155dp"
+        android:columnCount="3">
+
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic1" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic2" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic3" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic4" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic5" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic6" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic7" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic8" />
+        <ImageView style="@style/s5_avatar" android:src="@drawable/profile_pic9" />
+    </GridLayout>
+
+    <ImageButton
+        android:id="@+id/dlg_btn_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
+        app:srcCompat="@drawable/save_orange_btn" />
+
+</LinearLayout>

@@ -9,6 +9,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class Screen4 extends AppCompatActivity {
+    // להגביל אורך של שם משתמש בשביל מסך 5
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

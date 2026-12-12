@@ -30,12 +30,12 @@
 
         <activity
             android:name=".Screen4"
-            android:exported="true"
+            android:exported="false"
             android:screenOrientation="portrait" />
 
         <activity
             android:name=".Screen5"
-            android:exported="false"
+            android:exported="true"
             android:screenOrientation="portrait" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

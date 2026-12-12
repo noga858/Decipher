@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- צבעי הנעצים במשחק -->
+    <color name="ball_yellow">#FFD21F</color>
+    <color name="ball_red">#F20D1E</color>
+    <color name="ball_green">#1FA548</color>
+    <color name="ball_blue">#0C8CE0</color>
 </resources>

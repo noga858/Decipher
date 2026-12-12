@@ -11,7 +11,7 @@
         <item name="android:layout_height">34dp</item>
         <item name="android:layout_marginStart">10dp</item>
         <item name="android:layout_marginTop">9dp</item>
-        <item name="android:background">@drawable/s4_field_background</item>
+        <item name="android:background">@drawable/beige_background</item>
         <item name="android:paddingStart">20dp</item>
         <item name="android:paddingEnd">8dp</item>
         <item name="android:paddingBottom">3dp</item>
@@ -58,13 +58,29 @@
     </style>
 
     <!-- עיצוב תמונת פרופיל בדיאלוג בחירה -->
-    <style name="s5_avatar">
+    <style name="s5_dialog_profilepic">
         <item name="android:layout_width">50dp</item>
         <item name="android:layout_height">50dp</item>
         <item name="android:layout_margin">2dp</item>
         <item name="android:padding">3dp</item>
         <item name="android:background">@drawable/profileoptions_border</item>
         <item name="android:scaleType">centerCrop</item>
+    </style>
+
+    <!-- תבנית נעץ כללית. הצבע והגודל נבחרים מחוץ לתבנית -->
+    <style name="ball">
+        <item name="android:background">@drawable/pin_base</item>
+        <item name="android:backgroundTintMode">multiply</item> <!-- קובע איך הרקע והצבע יתמזגו. כאן יהיה לרקע גוון של הצבע שנבחר- שחור לא יצבע ולבן יהיה בדיוק בצבע שנבחר -->
+        <item name="android:foreground">@drawable/pin_base_shine</item>
+    </style>
+
+    <!-- הנעץ לתצוגה במסך 7 -->
+    <style name="ball.small">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:layout_marginLeft">5dp</item>
     </style>
 
 

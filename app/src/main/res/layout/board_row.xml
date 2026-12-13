@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="36dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/tv_row_name"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="8"
+        android:background="@drawable/table_cell_red"
+        android:fontFamily="@font/bangers"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:textSize="14sp"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"  />
+    <!-- ה3 שורות האחרונות זה מאפשר שהטקסט ינוע אם הוא ארוך יותר מגודל התא -->
+
+    <TextView
+        android:id="@+id/tv_row_col1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="5"
+        android:background="@drawable/table_cell_beige"
+        android:fontFamily="@font/comic_neue"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever" />
+    <!-- ה3 שורות האחרונות זה מאפשר שהטקסט ינוע אם הוא ארוך יותר מגודל התא -->
+
+    <TextView
+        android:id="@+id/tv_row_col2"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="5"
+        android:background="@drawable/table_cell_beige"
+        android:fontFamily="@font/comic_neue"
+        android:gravity="center"
+        android:textColor="#000000"
+        android:textSize="13sp"
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever" />
+    <!-- ה3 שורות האחרונות זה מאפשר שהטקסט ינוע אם הוא ארוך יותר מגודל התא -->
+
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- רקע לטאב במסך 8: כהה כשהטאב נבחר, רגיל כשלא -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:drawable="@drawable/table_cell_beige_dark" />
+    <item android:drawable="@drawable/table_cell_beige" />
+</selector>

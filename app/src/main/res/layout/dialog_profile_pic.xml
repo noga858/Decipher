@@ -8,7 +8,6 @@
     android:orientation="vertical"
     android:padding="15dp">
 
-    <!-- 3 תמונות בכל שורה -->
     <GridLayout
         android:id="@+id/dlg_grid"
         android:layout_width="wrap_content"

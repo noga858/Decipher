@@ -8,4 +8,10 @@
     <color name="ball_red">#F20D1E</color>
     <color name="ball_green">#1FA548</color>
     <color name="ball_blue">#0C8CE0</color>
+
+    <!-- צבעי מסך 9 -->
+    <color name="s9_red">#E01010</color>
+    <color name="s9_red_dark">#B00C0C</color>
+    <color name="s9_yellow">#FFD21F</color>
+    <color name="s9_beige">#FFF6C2</color>
 </resources>

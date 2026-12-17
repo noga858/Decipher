@@ -59,7 +59,7 @@
                 android:background="@drawable/s9_spinner_base"
                 android:entries="@array/s9_music_types"
                 android:paddingRight="24dp"
-                android:popupBackground="@color/s9_red_dark"
+                android:popupBackground="@color/red_dark"
                 android:theme="@style/S9SpinnerTheme" />
         </LinearLayout>
 
@@ -89,8 +89,8 @@
                 android:max="100"
                 android:progress="50"
                 android:progressBackgroundTint="#000000"
-                android:progressTint="@color/s9_red"
-                android:thumbTint="@color/s9_yellow" />
+                android:progressTint="@color/red"
+                android:thumbTint="@color/yellow" />
         </LinearLayout>
 
         <!-- עיצוב רכיבי הצופן -->
@@ -120,7 +120,7 @@
                 android:background="@drawable/s9_spinner_base"
                 android:entries="@array/s9_code_components"
                 android:paddingRight="24dp"
-                android:popupBackground="@color/s9_red_dark"
+                android:popupBackground="@color/red_dark"
                 android:theme="@style/S9SpinnerTheme" />
         </LinearLayout>
 
@@ -151,37 +151,7 @@
                 android:background="@drawable/s9_spinner_base"
                 android:entries="@array/s9_color_modes"
                 android:paddingRight="24dp"
-                android:popupBackground="@color/s9_red_dark"
-                android:theme="@style/S9SpinnerTheme" />
-        </LinearLayout>
-
-        <!-- רמת קושי -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center"
-            android:orientation="horizontal"
-            android:paddingTop="6dp"
-            android:paddingBottom="6dp">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:fontFamily="@font/comic_neue"
-                android:text="change game mode:"
-                android:textColor="#000000"
-                android:textSize="16sp"
-                android:textStyle="bold" />
-
-            <Spinner
-                android:id="@+id/s9_spinner_game_mode"
-                android:layout_width="120dp"
-                android:layout_height="32dp"
-                android:background="@drawable/s9_spinner_base"
-                android:entries="@array/s9_game_modes"
-                android:paddingRight="24dp"
-                android:popupBackground="@color/s9_red_dark"
+                android:popupBackground="@color/red_dark"
                 android:theme="@style/S9SpinnerTheme" />
         </LinearLayout>
     </LinearLayout>

@@ -22,9 +22,4 @@
         <item>dark</item>
     </string-array>
 
-    <string-array name="s9_game_modes">
-        <item>easy</item>
-        <item>hard</item>
-    </string-array>
-
 </resources>

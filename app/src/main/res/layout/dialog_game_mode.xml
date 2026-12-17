@@ -8,11 +8,52 @@
     android:orientation="vertical"
     android:padding="15dp">
 
+    <RadioGroup
+        android:id="@+id/dlg_radio_level"
+        android:layout_width="200dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="130dp"
+        android:checkedButton="@+id/dlg_radio_easy"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@id/dlg_radio_easy"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/dlg_level_background"
+            android:fontFamily="@font/bangers"
+            android:gravity="center"
+            android:text="EASY"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:minHeight="0dp"
+            android:button="@null"
+            app:buttonCompat="@null" />
+        <!-- שלושת השורות האחרונות מבטלות את העיצוב הרגיל של Radiobtn כדי שכאן יראה כמו כפתור רגיל -->
+
+        <RadioButton
+            android:id="@+id/dlg_radio_hard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/dlg_level_background"
+            android:fontFamily="@font/bangers"
+            android:gravity="center"
+            android:text="HARD"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:minHeight="0dp"
+            android:button="@null"
+            app:buttonCompat="@null" />
+        <!-- שלושת השורות האחרונות מבטלות את העיצוב הרגיל של Radiobtn כדי שכאן יראה כמו כפתור רגיל -->
+    </RadioGroup>
+
     <ImageButton
         android:id="@+id/dlg_btn_singleplay"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="100dp"
+        android:layout_marginTop="10dp"
         android:background="@android:color/transparent"
         android:scaleType="fitCenter"
         app:srcCompat="@drawable/singleplayer_btn" />
@@ -21,7 +62,7 @@
         android:id="@+id/dlg_btn_multiplay"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="15dp"
+        android:layout_marginTop="8dp"
         android:background="@android:color/transparent"
         android:scaleType="fitCenter"
         app:srcCompat="@drawable/multiplayer_btn" />

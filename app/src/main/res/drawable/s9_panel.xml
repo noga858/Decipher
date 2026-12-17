@@ -11,7 +11,7 @@
 
     <item android:right="4dp" android:bottom="4dp">
         <shape android:shape="rectangle">
-            <solid android:color="@color/s9_beige" />
+            <solid android:color="@color/beige" />
             <stroke
                 android:width="3dp"
                 android:color="#000000" />

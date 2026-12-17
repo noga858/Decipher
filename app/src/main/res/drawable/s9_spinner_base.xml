@@ -5,7 +5,7 @@
     <!-- הקופסה האדומה -->
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="@color/s9_red" />
+            <solid android:color="@color/red" />
             <stroke
                 android:width="2dp"
                 android:color="#000000" />
@@ -18,7 +18,7 @@
         android:width="24dp"
         android:gravity="right">
         <shape android:shape="rectangle">
-            <solid android:color="@color/s9_yellow" />
+            <solid android:color="@color/yellow" />
             <stroke
                 android:width="2dp"
                 android:color="#000000" />

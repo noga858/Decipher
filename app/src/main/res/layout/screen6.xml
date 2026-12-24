@@ -1,10 +1,340 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/s6_background"
     tools:context=".Screen6">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <!-- פס עליון: כותרת, רמה ותפריט -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingLeft="12dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingTop="14dp">
+
+            <ImageView
+                android:id="@+id/s6_imgv_title"
+                android:layout_width="match_parent"
+                android:layout_height="47dp"
+                android:scaleType="fitStart"
+                app:srcCompat="@drawable/s6_title_multi" />
+
+            <TextView
+                android:id="@+id/s6_tv_level"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="4dp"
+                android:fontFamily="@font/bangers"
+                android:text="level: easy"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/s6_btn_menu"
+            android:layout_width="86dp"
+            android:layout_height="80dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/menu_pic_smaller" />
+    </LinearLayout>
+
+    <!-- לוח המשחק. הניחוש הראשון בשורה התחתונה -->
+    <LinearLayout
+        android:id="@+id/s6_board"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/s9_panel"
+        android:orientation="vertical"
+        android:paddingLeft="7dp"
+        android:paddingTop="7dp"
+        android:paddingRight="11dp"
+        android:paddingBottom="8dp">
+
+        <!-- שורת הצופן, הטיימר והעצירה -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginBottom="3dp"
+            android:background="@drawable/table_cell_red"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="6dp"
+            android:paddingRight="8dp">
+
+            <TextView
+                android:id="@+id/s6_code1"
+                style="@style/s6_code" />
+
+            <TextView
+                android:id="@+id/s6_code2"
+                style="@style/s6_code" />
+
+            <TextView
+                android:id="@+id/s6_code3"
+                style="@style/s6_code" />
+
+            <TextView
+                android:id="@+id/s6_code4"
+                style="@style/s6_code" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/s6_tv_timer"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="6dp"
+                android:background="@drawable/table_cell_beige"
+                android:fontFamily="@font/bangers"
+                android:gravity="center"
+                android:text="00:00"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+            <!-- התמונה תוחלף בג'אווה בין עצירה להמשך -->
+            <ImageButton
+                android:id="@+id/s6_btn_pause"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@android:color/transparent"
+                android:padding="0dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/s6_pause_btn" />
+        </LinearLayout>
+
+        <include
+            android:id="@+id/row10"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row9"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row8"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row7"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row6"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row5"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row4"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row3"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row2"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/row1"
+            layout="@layout/game_row"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="3dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <!-- שורת הצבעים וכפתור שליחת הניחוש -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="8dp"
+        android:background="@drawable/s9_panel"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="7dp"
+        android:paddingRight="9dp"
+        android:paddingBottom="4dp">
+
+        <ImageView
+            android:id="@+id/s6_ball_red"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_red" />
+
+        <ImageView
+            android:id="@+id/s6_ball_yellow"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_yellow" />
+
+        <ImageView
+            android:id="@+id/s6_ball_green"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_green" />
+
+        <ImageView
+            android:id="@+id/s6_ball_blue"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_blue" />
+
+        <ImageView
+            android:id="@+id/s6_ball_pink"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_pink" />
+
+        <ImageView
+            android:id="@+id/s6_ball_purple"
+            style="@style/ball.choice"
+            android:backgroundTint="@color/ball_purple" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/s6_btn_check"
+            android:layout_width="56dp"
+            android:layout_height="52dp"
+            android:background="@android:color/transparent"
+            android:padding="0dp"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/s6_check_btn" />
+    </LinearLayout>
+
+    <!-- פס תחתון: עזרה מהבוט, תור ולוח היריב -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingLeft="12dp"
+        android:paddingTop="4dp"
+        android:paddingRight="8dp"
+        android:paddingBottom="4dp">
+
+        <ImageButton
+            android:id="@+id/s6_btn_help"
+            android:layout_width="84dp"
+            android:layout_height="77dp"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/s6_help_btn" />
+
+        <!-- מוצג רק ב-multiplayer -->
+        <TextView
+            android:id="@+id/s6_tv_turn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/bangers"
+            android:gravity="center"
+            android:text="your turn!"
+            android:textColor="@color/red"
+            android:textSize="22sp" />
+
+        <!-- כפתור לוח היריב. מוצג רק ב-multiplayer -->
+        <LinearLayout
+            android:id="@+id/s6_btn_opponent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/s9_panel"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingLeft="6dp"
+            android:paddingTop="5dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="9dp">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="60dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/s6_playerboard_sign" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="66dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/bangers"
+                    android:text="opponent"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/s6_tv_opponent_count"
+                    android:layout_width="66dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/bangers"
+                    android:text="0 / 10"
+                    android:textColor="#000000"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

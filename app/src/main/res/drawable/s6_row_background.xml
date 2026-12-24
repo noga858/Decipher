@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- מסך 6- רקע לשורת ניחוש רגילה -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/s6_row" />
+    <stroke android:width="2dp" android:color="#000000" />
+</shape>

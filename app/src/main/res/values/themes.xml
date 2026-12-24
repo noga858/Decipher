@@ -83,6 +83,47 @@
         <item name="android:layout_marginLeft">5dp</item>
     </style>
 
+    <!-- מסך 6- הנעצים בשורת הצבעים, שמהם בוחרים צבע לניחוש -->
+    <style name="ball.choice">
+        <item name="android:layout_width">42dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:layout_marginLeft">1dp</item>
+        <item name="android:layout_marginRight">1dp</item>
+    </style>
+
+    <!-- מסך 6- מקום לנעץ בשורת ניחוש. מתחיל כחור ריק -->
+    <style name="s6_slot">
+        <item name="android:layout_width">34dp</item>
+        <item name="android:layout_height">34dp</item>
+        <item name="android:layout_marginLeft">6dp</item>
+        <item name="android:layout_marginRight">6dp</item>
+        <item name="android:background">@drawable/s6_hole</item>
+    </style>
+
+    <!-- מסך 6- מקום לסימון בול/פגיעה. מתחיל ריק -->
+    <style name="s6_peg">
+        <item name="android:layout_width">15dp</item>
+        <item name="android:layout_height">15dp</item>
+        <item name="android:layout_marginLeft">2dp</item>
+        <item name="android:layout_marginRight">2dp</item>
+        <item name="android:background">@drawable/s6_peg_empty</item>
+    </style>
+
+    <!-- מסך 6- עיגול "?" בשורת הצופן. אותו גודל כמו s6_slot, כדי שיהיה בדיוק מעל החורים -->
+    <style name="s6_code">
+        <item name="android:layout_width">34dp</item>
+        <item name="android:layout_height">34dp</item>
+        <item name="android:layout_marginLeft">6dp</item>
+        <item name="android:layout_marginRight">6dp</item>
+        <item name="android:background">@drawable/s6_code_circle</item>
+        <item name="android:fontFamily">@font/bangers</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:text">?</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
     <!-- תא כותרת בטבלת מסך 8 -->
     <style name="s8_header">
         <item name="android:layout_width">0dp</item>

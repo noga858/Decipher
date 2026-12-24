@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- מסך 6- שורת ניחוש אחת. נכנסת ללוח 10 פעמים בעזרת include -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:background="@drawable/s6_row_background"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="6dp"
+    android:paddingRight="8dp">
+
+    <!-- הנעצים -->
+    <ImageView
+        android:id="@+id/slot1"
+        style="@style/s6_slot" />
+
+    <ImageView
+        android:id="@+id/slot2"
+        style="@style/s6_slot" />
+
+    <ImageView
+        android:id="@+id/slot3"
+        style="@style/s6_slot" />
+
+    <ImageView
+        android:id="@+id/slot4"
+        style="@style/s6_slot" />
+
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <!-- המשוב -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/table_cell_beige"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/peg1"
+            style="@style/s6_peg" />
+
+        <ImageView
+            android:id="@+id/peg2"
+            style="@style/s6_peg" />
+
+        <ImageView
+            android:id="@+id/peg3"
+            style="@style/s6_peg" />
+
+        <ImageView
+            android:id="@+id/peg4"
+            style="@style/s6_peg" />
+    </LinearLayout>
+
+</LinearLayout>

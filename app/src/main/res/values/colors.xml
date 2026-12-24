@@ -13,5 +13,11 @@
     <color name="ball_red">#F20D1E</color>
     <color name="ball_green">#1FA548</color>
     <color name="ball_blue">#0C8CE0</color>
+    <color name="ball_pink">#FF6FCF</color>
+    <color name="ball_purple">#7A35C0</color>
+
+    <!-- צבעי השורות בלוח במסך 6 -->
+    <color name="s6_row">#FFE29A</color>
+    <color name="s6_row_active">#5FE8B5</color>
 
 </resources>
